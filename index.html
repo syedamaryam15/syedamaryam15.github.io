@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryam Imran Shah – CS Developer & ML Enthusiast</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fafafa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        /* HEADER */
+        header {
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: #666;
+            font-weight: 400;
+            margin-bottom: 24px;
+        }
+
+        .university {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        /* SKILLS */
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .skill-tag {
+            background: #f0f0f0;
+            padding: 10px 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #333;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+            transition: all 0.2s ease;
+        }
+
+        .skill-tag:hover {
+            background: #e8f1f8;
+            border-color: #4a7c9e;
+            color: #4a7c9e;
+        }
+
+        /* LEARNING JOURNEY */
+        .journey-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #4a7c9e;
+            border-radius: 2px;
+        }
+
+        .journey-text strong {
+            color: #4a7c9e;
+        }
+
+        /* PROJECTS SECTION */
+        .projects-container {
+            display: grid;
+            gap: 24px;
+        }
+
+        .project-card {
+            background: #fff;
+            padding: 24px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            border-color: #4a7c9e;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+
+        .project-desc {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .project-stack {
+            font-size: 13px;
+            color: #888;
+            margin-top: 12px;
+        }
+
+        .stack-badge {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 4px 10px;
+            border-radius: 12px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        /* CONTACT */
+        .contact-section {
+            background: #f9f9f9;
+            padding: 32px;
+            border-radius: 8px;
+            margin-top: 48px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            min-width: 100px;
+            color: #666;
+        }
+
+        .contact-value {
+            color: #1a1a1a;
+            text-decoration: none;
+            border-bottom: 1px solid #4a7c9e;
+            transition: color 0.2s ease;
+        }
+
+        .contact-value:hover {
+            color: #4a7c9e;
+        }
+
+        /* LINKS */
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 24px;
+            flex-wrap: wrap;
+        }
+
+        a.social-btn {
+            color: #4a7c9e;
+            text-decoration: none;
+            font-weight: 500;
+            padding-bottom: 2px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        a.social-btn:hover {
+            border-bottom-color: #4a7c9e;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 60px;
+            padding-top: 32px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            font-size: 14px;
+            color: #999;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 16px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            }
+
+            .contact-section {
+                padding: 24px;
+            }
+
+            .social-links {
+                gap: 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>Maryam Imran Shah</h1>
+            <p class="tagline">Computer Science Developer & ML Enthusiast</p>
+            <p class="university">📚 COMSATS University Islamabad</p>
+        </header>
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="section">
+            <div class="section-title">Technical Skills</div>
+            <div class="skills-grid">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">C++</div>
+                <div class="skill-tag">Git</div>
+                <div class="skill-tag">DSA</div>
+                <div class="skill-tag">Machine Learning</div>
+                <div class="skill-tag">Data Structures</div>
+                <div class="skill-tag">Algorithms</div>
+            </div>
+        </section>
+
+        <!-- LEARNING JOURNEY -->
+        <section class="section">
+            <div class="section-title">Current Focus</div>
+            <div class="journey-text">
+                <strong>Building strong CS fundamentals</strong> with hands-on projects in competitive programming and machine learning. 
+                Currently working through a structured summer learning plan focusing on <strong>ML/AI foundations</strong> 
+                and strengthening skills in <strong>Java (Programming Fundamentals)</strong> and <strong>C++ (Data Structures & Algorithms)</strong>.
+                <br><br>
+                <strong>Goal:</strong> Master core CS concepts, contribute to real-world projects, and pursue a fully funded Master's degree (DAAD) in Germany.
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section">
+            <div class="section-title">Projects & Learning</div>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-title">Summer 2026 Learning Roadmap</div>
+                    <div class="project-desc">
+                        Structured 10-week self-study plan with parallel tracks: 5 hours/day on ML/AI foundations (Andrew Ng, 3Blue1Brown, Kaggle), 
+                        3 hours/day on Java fundamentals and C++ DSA. Tracking progress on GitHub with weekly projects.
+                    </div>
+                    <div class="project-stack">
+                        <span class="stack-badge">Python</span>
+                        <span class="stack-badge">Machine Learning</span>
+                        <span class="stack-badge">Self-Study</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title">DSA & Competitive Programming</div>
+                    <div class="project-desc">
+                        Working through Data Structures and Algorithms in C++. Focus on recursion, trees, graphs (BFS/DFS), 
+                        and sorting algorithms. Building problem-solving speed and optimization skills.
+                    </div>
+                    <div class="project-stack">
+                        <span class="stack-badge">C++</span>
+                        <span class="stack-badge">Algorithms</span>
+                        <span class="stack-badge">Problem Solving</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title">Future FYP Ideas</div>
+                    <div class="project-desc">
+                        Exploring <strong>Urdu NLP</strong> as final year project topic. Also interested in virtual try-on apps 
+                        (computer vision + ML), AI student assistants, and multilingual chatbots for everyday Pakistani users.
+                    </div>
+                    <div class="project-stack">
+                        <span class="stack-badge">NLP</span>
+                        <span class="stack-badge">Computer Vision</span>
+                        <span class="stack-badge">AI/ML</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section">
+            <div class="section-title" style="color: #1a1a1a; margin-bottom: 24px;">Get In Touch</div>
+            
+            <div class="contact-item">
+                <span class="contact-label">📞 Phone:</span>
+                <a href="tel:+923329563403" class="contact-value">+92 332 956 3403</a>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-label">📧 Email:</span>
+                <a href="mailto:syedamaryamshah15@gmail.com" class="contact-value">syedamaryamshah15@gmail.com</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com" class="social-btn">→ GitHub</a>
+                <a href="https://linkedin.com" class="social-btn">→ LinkedIn</a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Maryam Imran Shah © 2026 | Islamabad, Pakistan</p>
+        </footer>
+    </div>
+</body>
+</html>
